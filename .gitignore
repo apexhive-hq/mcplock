@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.mcplock/
+.tmp/
+*.tgz
+*.log
+coverage/
+mcplock.lock.json
+!examples/*.json

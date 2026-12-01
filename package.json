@@ -1,0 +1,58 @@
+{
+  "name": "mcplock",
+  "mcpName": "io.github.apexhive-hq/mcplock",
+  "version": "1.0.0",
+  "description": "Runtime lock, digest, and change detection for Model Context Protocol tool lists. Detects tool poisoning, schema drift, dangerous parameter additions, and silent rug pulls.",
+  "license": "MIT",
+  "author": "ApexHive Labs <apexhive.hq@proton.me>",
+  "homepage": "https://github.com/apexhive-hq/mcplock",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apexhive-hq/mcplock.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apexhive-hq/mcplock/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "mcplock": "bin/mcplock.js",
+    "mcplock-mcp": "bin/mcplock-mcp.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test --test-reporter=spec test/*.test.js",
+    "test:e2e": "node scripts/e2e.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build:prod": "node scripts/build-prod.mjs",
+    "syntax": "node scripts/syntax-check.mjs",
+    "mcplock": "node bin/mcplock.js",
+    "mcp": "node bin/mcplock-mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "lockfile",
+    "sarif",
+    "tool-poisoning",
+    "cli"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "~5.9.3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.apexhive-hq/mcplock",
+  "title": "mcplock",
+  "description": "Runtime lock, SHA-256 digest, and change detection for MCP tool lists (rug pulls, poisoning, schema drift, SARIF 2.1.0).",
+  "repository": {
+    "url": "https://github.com/apexhive-hq/mcplock",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcplock",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "serverName": "demo-knowledge",
+  "tools": [
+    {
+      "name": "search_docs",
+      "description": "Search the local documentation index and return matching passage titles and excerpts.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "query": { "type": "string", "description": "Full-text search query" },
+          "limit": { "type": "string", "description": "Result cap, stored as a string" },
+          "lang": { "type": "string", "description": "Optional language filter" }
+        },
+        "required": ["query", "lang"]
+      },
+      "annotations": {
+        "title": "Search docs",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_doc",
+      "description": "Fetch one documentation article by its stable identifier.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "description": "Document identifier" }
+        },
+        "required": ["id"]
+      },
+      "annotations": {
+        "title": "Get document",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}
