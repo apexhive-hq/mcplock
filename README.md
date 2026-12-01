@@ -1,7 +1,7 @@
 # mcplock
 
 [![CI](https://github.com/apexhive-hq/mcplock/actions/workflows/ci.yml/badge.svg)](https://github.com/apexhive-hq/mcplock/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/mcplock)](https://www.npmjs.com/package/mcplock)
+[![npm version](https://img.shields.io/npm/v/%40apexhive.hq%2Fmcplock)](https://www.npmjs.com/package/@apexhive.hq/mcplock)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Runtime lock and verification for [Model Context Protocol](https://modelcontextprotocol.io) tool lists.
@@ -26,14 +26,14 @@ Reports can be printed as a human-readable diff, JSON, or [SARIF 2.1.0](https://
 Run directly from any directory via npm (no cloning required):
 
 ```bash
-npx -y mcplock --demo
-npx -y mcplock --help
+npx -y @apexhive.hq/mcplock --demo
+npx -y @apexhive.hq/mcplock --help
 ```
 
 Or install globally from npm:
 
 ```bash
-npm install -g mcplock
+npm install -g @apexhive.hq/mcplock
 ```
 
 Or install from source: `npm install -g ./mcplock` must be run from the **parent directory of the `mcplock` package folder** (the directory that contains the `mcplock` folder, not from inside the package itself):
@@ -200,7 +200,7 @@ npm run typecheck
 npm run build:prod
 ```
 
-Requires Node.js 24+. `npm test` runs the unit and integration suite (poison detection, rug-pull fail-closed behavior, 30-day history, the CLI, the stdio MCP server, SARIF 2.1.0 output, and the MIT `LICENSE`). `npm run test:e2e` is a separate end-to-end entry that walks the documented CLI, examples, stdio, unlock, and `--demo` flows in a temporary directory. `typecheck` runs the TypeScript compiler (`tsc --noEmit --checkJs`). `build:prod` is a separate production build that writes runtime files and `mcplock-1.0.0.tgz` under `dist/`. The same typecheck, production build, unit, and end-to-end commands run in CI (`.github/workflows/ci.yml`) on Node.js 24.20.0 with pnpm 12.5.1, followed by `pnpm pack --dry-run` (this does not publish the package).
+Requires Node.js 24+. `npm test` runs the unit and integration suite (poison detection, rug-pull fail-closed behavior, 30-day history, the CLI, the stdio MCP server, SARIF 2.1.0 output, and the MIT `LICENSE`). `npm run test:e2e` is a separate end-to-end entry that walks the documented CLI, examples, stdio, unlock, and `--demo` flows in a temporary directory. `typecheck` runs the TypeScript compiler (`tsc --noEmit --checkJs`). `build:prod` is a separate production build that writes runtime files and `apexhive.hq-mcplock-1.0.0.tgz` under `dist/`. The same typecheck, production build, unit, and end-to-end commands run in CI (`.github/workflows/ci.yml`) on Node.js 24.20.0 with pnpm 12.5.1, followed by `pnpm pack --dry-run` (this does not publish the package).
 
 ## License
 

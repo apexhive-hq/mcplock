@@ -1,5 +1,5 @@
 {
-  "name": "mcplock",
+  "name": "@apexhive.hq/mcplock",
   "mcpName": "io.github.apexhive-hq/mcplock",
   "version": "1.0.0",
   "description": "Runtime lock, digest, and change detection for Model Context Protocol tool lists. Detects tool poisoning, schema drift, dangerous parameter additions, and silent rug pulls.",
@@ -8,7 +8,7 @@
   "homepage": "https://github.com/apexhive-hq/mcplock",
   "repository": {
     "type": "git",
-    "url": "https://github.com/apexhive-hq/mcplock.git"
+    "url": "git+https://github.com/apexhive-hq/mcplock.git"
   },
   "bugs": {
     "url": "https://github.com/apexhive-hq/mcplock/issues"

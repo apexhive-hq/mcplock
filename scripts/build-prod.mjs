@@ -11,7 +11,8 @@ const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
 if (typeof pkg.name !== 'string' || typeof pkg.version !== 'string' || pkg.name.length === 0 || pkg.version.length === 0) {
   throw new Error('build:prod requires package.json name and version');
 }
-const tarballName = `${pkg.name}-${pkg.version}.tgz`;
+const safePkgName = pkg.name.replace(/^@/, '').replaceAll('/', '-');
+const tarballName = `${safePkgName}-${pkg.version}.tgz`;
 
 /**
  * @param {string} dir

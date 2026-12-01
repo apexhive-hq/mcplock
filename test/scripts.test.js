@@ -26,7 +26,7 @@ test('build:prod writes distinct artifacts under dist/', () => {
     : '';
   assert.notEqual(build, typo);
   assert.match(build, /package\.json/);
-  assert.match(build, /\$\{pkg\.name\}-\$\{pkg\.version\}\.tgz/);
+  assert.match(build, /-\$\{pkg\.version\}\.tgz/);
   assert.match(build, /BUILDINFO\.json/);
 });
 

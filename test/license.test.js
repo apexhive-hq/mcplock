@@ -63,6 +63,7 @@ test('npm pack includes LICENSE, README, bin, src, and examples (no publish)', (
   assert.ok([...names].some((n) => n.includes('examples/clean-tools.json')));
   assert.ok([...names].some((n) => n.includes('src/cli.js')));
   const pkg = JSON.parse(readFileSync(join(packageRoot, 'package.json'), 'utf8'));
+  const expectedFilename = `${pkg.name.replace(/^@/, '').replaceAll('/', '-')}-${pkg.version}.tgz`;
   const filename = info.filename || info.id || '';
-  assert.equal(String(filename), `${pkg.name}-${pkg.version}.tgz`);
+  assert.equal(String(filename), expectedFilename);
 });
