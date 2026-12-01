@@ -61,7 +61,7 @@ test('SECURITY.md and CHANGELOG.md are professional and do not leak internal wor
 });
 
 test('README CLI fence is 1:1 with --help output', () => {
-  const readme = readFileSync(join(packageRoot, 'README.md'), 'utf8');
+  const readme = readFileSync(join(packageRoot, 'README.md'), 'utf8').replaceAll('\r\n', '\n');
   const start = readme.indexOf('## CLI');
   assert.ok(start >= 0);
   const fenceStart = readme.indexOf('```\n', start);
